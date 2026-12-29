@@ -1,0 +1,24 @@
+# Registro delle modifiche
+
+<p align="center">
+  <a href="../../CHANGELOG.md">English</a> ·
+  <a href="CHANGELOG.zh-CN.md">简体中文</a> ·
+  <a href="CHANGELOG.zh-TW.md">繁體中文</a> ·
+  <a href="CHANGELOG.ja.md">日本語</a> ·
+  <a href="CHANGELOG.ko.md">한국어</a> ·
+  <a href="CHANGELOG.de.md">Deutsch</a> ·
+  <a href="CHANGELOG.es.md">Español</a> ·
+  <a href="CHANGELOG.fr.md">Français</a> ·
+  Italiano ·
+  <a href="CHANGELOG.nl.md">Nederlands</a>
+</p>
+
+Tutte le modifiche rilevanti di AppShots sono documentate in questo file.
+Il formato si basa su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e il progetto segue il [versionamento semantico](https://semver.org/).
+
+> Questo documento è una traduzione di [CHANGELOG.md](../../CHANGELOG.md). In caso di differenze, fa fede la versione inglese.
+
+## v1.0.0  - 2026-12-29
+
+### Aggiunto
+- Prima versione.
