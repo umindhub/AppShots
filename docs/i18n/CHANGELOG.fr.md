@@ -18,6 +18,11 @@ Le format s’appuie sur [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 > Ce document est une traduction de [CHANGELOG.md](../../CHANGELOG.md). En cas de divergence, la version anglaise fait foi.
 
+## v1.0.2  - 2026-12-30
+
+### Modifié
+- Mise à jour logicielle: Mises à jour améliorées : les nouvelles versions se téléchargent automatiquement et s’installent quand vous le souhaitez.
+
 ## v1.0.1  - 2026-12-30
 
 ### Ajouté

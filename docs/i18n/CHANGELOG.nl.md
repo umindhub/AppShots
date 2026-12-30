@@ -18,6 +18,11 @@ De opmaak is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 
 > Dit is een vertaling van [CHANGELOG.md](../../CHANGELOG.md). Bij verschillen is de Engelse versie leidend.
 
+## v1.0.2  - 2026-12-30
+
+### Gewijzigd
+- Software-update: Updates verbeterd: nieuwe versies worden automatisch gedownload en je kunt updaten wanneer je wilt.
+
 ## v1.0.1  - 2026-12-30
 
 ### Toegevoegd
