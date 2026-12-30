@@ -18,6 +18,15 @@ Il formato si basa su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e
 
 > Questo documento è una traduzione di [CHANGELOG.md](../../CHANGELOG.md). In caso di differenze, fa fede la versione inglese.
 
+## v1.0.1  - 2026-12-30
+
+### Aggiunto
+#### Tela
+- Aggiunta la scorciatoia Cmd+T per mostrare o nascondere la tela.
+
+### Modificato
+- Finestra di benvenuto: Regolata la dimensione predefinita della finestra.
+
 ## v1.0.0  - 2026-12-29
 
 ### Aggiunto

@@ -18,6 +18,15 @@ Le format s’appuie sur [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 > Ce document est une traduction de [CHANGELOG.md](../../CHANGELOG.md). En cas de divergence, la version anglaise fait foi.
 
+## v1.0.1  - 2026-12-30
+
+### Ajouté
+#### Canevas
+- Ajout du raccourci Cmd+T pour afficher ou masquer le canevas.
+
+### Modifié
+- Fenêtre de bienvenue: Taille par défaut de la fenêtre ajustée.
+
 ## v1.0.0  - 2026-12-29
 
 ### Ajouté

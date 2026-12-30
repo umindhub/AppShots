@@ -17,6 +17,15 @@ All notable changes to AppShots are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## v1.0.1  - 2026-12-30
+
+### Added
+#### Canvas
+- Added the Cmd+T shortcut to show or hide the canvas.
+
+### Changed
+- Welcome Window: Adjusted the default window size.
+
 ## v1.0.0  - 2026-12-29
 
 ### Added

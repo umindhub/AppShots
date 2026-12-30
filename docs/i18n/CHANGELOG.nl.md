@@ -18,6 +18,15 @@ De opmaak is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 
 > Dit is een vertaling van [CHANGELOG.md](../../CHANGELOG.md). Bij verschillen is de Engelse versie leidend.
 
+## v1.0.1  - 2026-12-30
+
+### Toegevoegd
+#### Canvas
+- Sneltoets Cmd+T toegevoegd om het canvas te tonen of te verbergen.
+
+### Gewijzigd
+- Welkomstvenster: Standaardgrootte van het venster aangepast.
+
 ## v1.0.0  - 2026-12-29
 
 ### Toegevoegd

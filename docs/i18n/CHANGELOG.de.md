@@ -18,6 +18,15 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 > Dies ist eine Übersetzung von [CHANGELOG.md](../../CHANGELOG.md). Bei Abweichungen gilt die englische Fassung.
 
+## v1.0.1  - 2026-12-30
+
+### Hinzugefügt
+#### Leinwand
+- Tastenkürzel Cmd+T zum Ein- und Ausblenden der Leinwand hinzugefügt.
+
+### Geändert
+- Willkommensfenster: Standardgröße des Fensters angepasst.
+
 ## v1.0.0  - 2026-12-29
 
 ### Hinzugefügt
