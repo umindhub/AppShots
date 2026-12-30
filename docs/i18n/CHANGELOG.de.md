@@ -18,6 +18,11 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 > Dies ist eine Übersetzung von [CHANGELOG.md](../../CHANGELOG.md). Bei Abweichungen gilt die englische Fassung.
 
+## v1.0.3  - 2026-12-30
+
+### Behoben
+- Seitenleiste: Ein Problem beim Scrollen der linken Seitenleiste wurde behoben.
+
 ## v1.0.2  - 2026-12-30
 
 ### Geändert

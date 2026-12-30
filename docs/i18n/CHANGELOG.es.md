@@ -18,6 +18,11 @@ El formato se basa en [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) y
 
 > Este documento es una traducción de [CHANGELOG.md](../../CHANGELOG.md). En caso de discrepancia, prevalece la versión en inglés.
 
+## v1.0.3  - 2026-12-30
+
+### Corregido
+- Barra lateral: Se ha corregido un problema de desplazamiento en la barra lateral izquierda.
+
 ## v1.0.2  - 2026-12-30
 
 ### Cambiado
