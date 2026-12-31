@@ -18,6 +18,12 @@ El formato se basa en [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) y
 
 > Este documento es una traducción de [CHANGELOG.md](../../CHANGELOG.md). En caso de discrepancia, prevalece la versión en inglés.
 
+## v1.0.4  - 2026-12-31
+
+### Añadido
+#### App Store Connect
+- Nueva función para subir contenido a App Store Connect.
+
 ## v1.0.3  - 2026-12-30
 
 ### Corregido

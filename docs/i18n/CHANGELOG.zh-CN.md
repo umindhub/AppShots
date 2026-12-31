@@ -18,6 +18,12 @@ AppShots 的所有重要变更都记录在此文件中。
 
 > 本文为 [CHANGELOG.md](../../CHANGELOG.md) 的译文，如有出入，以英文版为准。
 
+## v1.0.4  - 2026-12-31
+
+### 新增
+#### App Store Connect
+- 新增上传到 App Store Connect 的功能。
+
 ## v1.0.3  - 2026-12-30
 
 ### 修复

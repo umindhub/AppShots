@@ -18,6 +18,12 @@ De opmaak is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 
 > Dit is een vertaling van [CHANGELOG.md](../../CHANGELOG.md). Bij verschillen is de Engelse versie leidend.
 
+## v1.0.4  - 2026-12-31
+
+### Toegevoegd
+#### App Store Connect
+- Uploaden naar App Store Connect toegevoegd.
+
 ## v1.0.3  - 2026-12-30
 
 ### Opgelost

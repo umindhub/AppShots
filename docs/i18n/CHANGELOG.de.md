@@ -18,6 +18,12 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 > Dies ist eine Übersetzung von [CHANGELOG.md](../../CHANGELOG.md). Bei Abweichungen gilt die englische Fassung.
 
+## v1.0.4  - 2026-12-31
+
+### Hinzugefügt
+#### App Store Connect
+- Hochladen zu App Store Connect hinzugefügt.
+
 ## v1.0.3  - 2026-12-30
 
 ### Behoben

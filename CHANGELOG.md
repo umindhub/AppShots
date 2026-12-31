@@ -17,6 +17,12 @@ All notable changes to AppShots are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## v1.0.4  - 2026-12-31
+
+### Added
+#### App Store Connect
+- Added uploading to App Store Connect.
+
 ## v1.0.3  - 2026-12-30
 
 ### Fixed
