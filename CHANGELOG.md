@@ -17,6 +17,15 @@ All notable changes to AppShots are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## v1.0.6  - 2027-01-01
+
+### Added
+#### Settings
+- Added a display of keyboard shortcuts.
+
+### Fixed
+- General: Fixed some bugs.
+
 ## v1.0.5  - 2027-01-01
 
 ### Added
