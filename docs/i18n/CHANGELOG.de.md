@@ -18,6 +18,15 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 > Dies ist eine Übersetzung von [CHANGELOG.md](../../CHANGELOG.md). Bei Abweichungen gilt die englische Fassung.
 
+## v1.0.5  - 2027-01-01
+
+### Hinzugefügt
+#### Offizielle Bibliothek
+- Emojis zur offiziellen Bibliothek hinzugefügt.
+
+### Behoben
+- Allgemein: Einige Fehler behoben.
+
 ## v1.0.4  - 2026-12-31
 
 ### Hinzugefügt
